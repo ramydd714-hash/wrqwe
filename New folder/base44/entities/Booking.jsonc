@@ -1,0 +1,40 @@
+{
+  "name": "Booking",
+  "type": "object",
+  "properties": {
+    "room": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "time": {
+      "type": "string"
+    },
+    "hours": {
+      "type": "number"
+    },
+    "people": {
+      "type": "number"
+    },
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "isStudent": {
+      "type": "boolean"
+    },
+    "payment": {
+      "type": "string"
+    },
+    "total": {
+      "type": "number"
+    }
+  },
+  "required": []
+}
